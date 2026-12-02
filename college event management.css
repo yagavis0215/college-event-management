@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>EVENT<span>HUB</span></h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to Our College Fest!</h2>
+    <p>Discover. Participate. Celebrate.</p>
+    <a href="#events" class="btn">Explore Events</a>
+</section>
+
+<section class="events" id="events">
+    <h2>Upcoming Events</h2>
+
+    <div class="event-container">
+
+        <div class="card">
+            <div class="emoji">💻</div>
+            <h3>Technical Symposium</h3>
+            <p>Show your coding and technical skills.</p>
+            <p><b>Date:</b> 10 December 2026</p>
+            <button>Register Now</button>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎤</div>
+            <h3>Cultural Fest</h3>
+            <p>Dance, music and exciting performances.</p>
+            <p><b>Date:</b> 12 December 2026</p>
+            <button>Register Now</button>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🏆</div>
+            <h3>Sports Meet</h3>
+            <p>Participate and showcase your talent.</p>
+            <p><b>Date:</b> 15 December 2026</p>
+            <button>Register Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Our Event</h2>
+    <p>
+        Our College Event Management System helps students
+        explore upcoming events, participate in activities
+        and experience unforgettable college moments.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: eventhub@college.com</p>
+    <p>Phone: 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 EVENTHUB | College Event Management System</p>
+</footer>
+
+</body>
+</html>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f9;
+    color: #222;
+}
+
+header {
+    background: #17132e;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header span {
+    color: #ffb703;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #ffb703;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    color: white;
+    background: linear-gradient(135deg, #21134e, #7045b5, #c04491);
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #ffb703;
+    padding: 13px 25px;
+    color: #17132e;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.events {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.events h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #0002;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.emoji {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #7045b5;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+button {
+    background: #7045b5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #ffb703;
+    color: black;
+}
+
+.about, .contact {
+    text-align: center;
+    padding: 50px 10%;
+    line-height: 1.8;
+}
+
+.about {
+    background: #e9e3f5;
+}
+
+footer {
+    background: #17132e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+</style>
